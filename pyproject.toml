@@ -1,0 +1,31 @@
+[project]
+name = "aegis-sync"
+version = "0.1.0"
+description = "A Decentralized Voting and Identity Ledger using FastAPI and WebSockets."
+authors = [
+    {name = "Chronos Team", email = "ssheralievichd@gmail.com"},
+]
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+keywords = ["fastapi", "websockets", "ledger", "asyncio", "cryptography"]
+
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "websockets",
+    "pydantic-settings",
+    "psycopg[binary, async]",
+    "sqlmodel",
+    "pydantic[email]",
+    "cryptography>=46.0.3",
+    "httpx>=0.28.1",
+]
+
+[tool.uv]
+dev-dependencies = ["pytest", "httpx", "black", "isort"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
